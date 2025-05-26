@@ -1,5 +1,8 @@
 {
   "dependencies": {
     "firebase": "^11.8.1"
+  },
+  "scripts": {
+    "preinstall": "node preinstall.js"
   }
 }
